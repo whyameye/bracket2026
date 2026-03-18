@@ -1,0 +1,15 @@
+# Claude Code local settings (contains local file paths)
+.claude/
+
+# Raw data files — regenerate with scripts/fetch_data.R
+data/team_box_2026.csv
+data/schedule_2026.csv
+data/matchups_2026.csv
+
+# Derived model artifacts — regenerate with scripts/build_features.R + train_model.R
+data/logit_model.rds
+data/team_stats_2026.csv
+
+# CBS Sports copyrighted template + generated outputs built from it
+cbs-sports-2026-bracket.pdf
+output/
